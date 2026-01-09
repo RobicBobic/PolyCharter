@@ -236,16 +236,16 @@ function App() {
 
   const faqs = [
     {
-      question: 'What is PolyRegime?',
-      answer: 'PolyRegime is a regulated prediction market platform where you can trade on the outcomes of real-world events. We offer markets on politics, sports, crypto, finance, and more.'
+      question: 'What is Poly Charter?',
+      answer: 'Poly Charter is a regulated prediction market platform where you can trade on the outcomes of real-world events. We offer markets on politics, sports, crypto, finance, and more.'
     },
     {
       question: 'How does trading work?',
-      answer: 'Trading on PolyRegime is simple: buy YES or NO shares on event outcomes. If you\'re correct when the market resolves, each share pays $1. You can buy low and sell high before resolution to lock in profits.'
+      answer: 'Trading on Poly Charter is simple: buy YES or NO shares on event outcomes. If you\'re correct when the market resolves, each share pays $1. You can buy low and sell high before resolution to lock in profits.'
     },
     {
-      question: 'Is PolyRegime legal in the US?',
-      answer: 'Yes! PolyRegime is fully regulated by the CFTC as a Designated Contract Market (DCM). We operate in compliance with all US regulations and maintain segregated customer funds.'
+      question: 'Is Poly Charter legal in the US?',
+      answer: 'Yes! Poly Charter is fully regulated by the CFTC as a Designated Contract Market (DCM). We operate in compliance with all US regulations and maintain segregated customer funds.'
     },
     {
       question: 'What wallets are supported?',
@@ -268,7 +268,7 @@ function App() {
       company: 'Hedge Fund Manager',
       image: 'SC',
       rating: 5,
-      text: 'PolyRegime has the best liquidity and fastest execution I have seen in any prediction market platform. Made over $50K in my first 6 months trading political events. The regulatory compliance gives me confidence to trade with significant capital.'
+      text: 'Poly Charter has the best liquidity and fastest execution I have seen in any prediction market platform. Made over $50K in my first 6 months trading political events. The regulatory compliance gives me confidence to trade with significant capital.'
     },
     {
       name: 'Michael Rodriguez',
@@ -340,8 +340,8 @@ function App() {
       <nav className="navbar">
         <div className="container nav-container">
           <div className="logo">
-            <img src="/logo.png" alt="PolyRegime" className="logo-image" />
-            <span className="logo-text">PolyRegime</span>
+            <img src="/logo.png" alt="Poly Charter" className="logo-image" />
+            <span className="logo-text">Poly Charter</span>
           </div>
           <div className="nav-links">
             <a href="#markets" onClick={(e) => { e.preventDefault(); scrollToSection('markets-section'); }}>Markets</a>
@@ -422,8 +422,8 @@ function App() {
                   <button className="featured-action-btn secondary" onClick={() => {
                     if (navigator.share) {
                       navigator.share({
-                        title: '2024 Presidential Election - PolyRegime',
-                        text: 'Check out this prediction market on PolyRegime!',
+                        title: '2024 Presidential Election - Poly Charter',
+                        text: 'Check out this prediction market on Poly Charter!',
                         url: window.location.href
                       });
                     } else {
@@ -689,7 +689,7 @@ function App() {
               <span className="section-label">SUCCESS STORIES</span>
               <h2 className="section-title">What Traders Say</h2>
               <p className="section-description">
-                Join thousands of satisfied traders who have found success on PolyRegime.
+                Join thousands of satisfied traders who have found success on Poly Charter.
               </p>
             </div>
           </div>
@@ -761,8 +761,8 @@ function App() {
           <div className="footer-content">
             <div className="footer-section">
               <div className="footer-logo-container">
-                <img src="/logo.png" alt="PolyRegime" className="footer-logo-image" />
-                <h3 className="footer-logo">PolyRegime</h3>
+                <img src="/logo.png" alt="Poly Charter" className="footer-logo-image" />
+                <h3 className="footer-logo">Poly Charter</h3>
               </div>
               <p className="footer-description">
                 The world's largest regulated prediction market platform.
@@ -792,7 +792,7 @@ function App() {
             </div>
           </div>
           <div className="footer-bottom">
-            <p>© 2024 PolyRegime. CFTC Regulated. All rights reserved.</p>
+            <p>© 2024 Poly Charter. CFTC Regulated. All rights reserved.</p>
           </div>
         </div>
       </footer>
@@ -804,7 +804,7 @@ function App() {
             <button className="modal-close" onClick={() => setShowSignIn(false)}>
               <X />
             </button>
-            <h2 className="modal-title">Sign In to PolyRegime</h2>
+            <h2 className="modal-title">Sign In to Poly Charter</h2>
             <div className="wallet-options">
               <button className="wallet-btn">
                 <Wallet className="wallet-icon-svg" />
@@ -844,7 +844,7 @@ function App() {
             <button className="modal-close" onClick={() => setShowSignUp(false)}>
               <X />
             </button>
-            <h2 className="modal-title">Join PolyRegime</h2>
+            <h2 className="modal-title">Join Poly Charter</h2>
             <div className="wallet-options">
               <button className="wallet-btn">
                 <Wallet className="wallet-icon-svg" />
@@ -1084,7 +1084,7 @@ function App() {
                   {showFeatureDetail.title === 'Portfolio Analytics' && 
                     'View your portfolio analytics from the Account Dashboard. All features are free for users with 10+ trades. Historical data is available for all closed positions.'}
                   {showFeatureDetail.title === 'Mobile Trading' && 
-                    'Download the PolyRegime app from the App Store or Google Play. Log in with your existing account credentials or create a new account directly in the app.'}
+                    'Download the Poly Charter app from the App Store or Google Play. Log in with your existing account credentials or create a new account directly in the app.'}
                 </p>
               </div>
 
